@@ -2,7 +2,7 @@
 
 ## Sobre mim
 
-Olá! Sou o Lorenzo, estudante de tecnologia de São Leopoldo (RS) e futuro programador.
+ Sou estudante de tecnologia de São Leopoldo (RS) e futuro programador.
 
 Faço o curso Técnico em Desenvolvimento de Sistemas Bilíngue no Senac São Leopoldo e o Ensino Médio Técnico em Informática na ETEP, onde estou construindo minha base em lógica de programação e desenvolvimento de software.
 
