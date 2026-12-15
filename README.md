@@ -1,12 +1,12 @@
 # Olá, eu sou o Lorenzo Borges 
 
-## Sobre mim
+## ℹ️Sobre mim
 
 ### Sou estudante de tecnologia de São Leopoldo (RS) e futuro programador.
 Faço o curso Técnico em Desenvolvimento de Sistemas Bilíngue no Senac São Leopoldo e o Ensino Médio Técnico em Informática na ETEP, onde estou construindo minha base em lógica de programação e desenvolvimento de software.
 
 
-## Atualmente estou aprendendo
+## ⚙️Atualmente estou aprendendo
 
 - Lógica de progrmamação
 - JavaScript
@@ -37,3 +37,18 @@ Faço o curso Técnico em Desenvolvimento de Sistemas Bilíngue no Senac São Le
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+
+---
+
+## 📚Conhecimentos em desenvolvimento
+
+- Lógica de programação
+- Planejar e administrar banco de dados
+- Desenvolver código orientado a objetos
+- Desenvolver e organizar interface gráfica para aplicações desktop
+- Programar aplicativos computacionais com integração de banco de dados para desktop
+- Gerenciar a configuração e versionamento de software
+- Executar testes e realizar melhorias em aplicativos computacionais Desktop
+- FrontEnd
+- BackEnd
+- Desenvolver e organizar interface gráfica para dispositivos móveis
